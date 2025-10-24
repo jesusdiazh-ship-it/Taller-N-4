@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio #2</title>
+    <script src="js/ejercicio2.js"></script>
+</head>
+<body>
+
+    <script>
+       
+        var titulo = crearElemento("h1");
+        adicionarTextoAtag("Guía Definitiva: HTML", titulo);
+        adicionarTagABody(titulo);
+
+        var subtitulo = crearTagConTexto("p", "Seleccione un ejercicio para practicar las etiquetas solicitadas en clase.");
+        adicionarTagABody(subtitulo);
+
+        var h3 = crearTagConTexto("h3", "Ejercicios");
+        adicionarTagABody(h3);
+
+        
+    var ul = crearElemento("ul");
+   
+    ul.style.textAlign = 'left';
+    ul.style.paddingLeft = '1.25rem';
+    ul.style.listStylePosition = 'outside';
+    ul.style.marginLeft = '0';
+
+    var li1 = crearElemento("li");
+    var enlace1 = crearElemento("a");
+    enlace1.href = "html/ejercicio1.html";
+    enlace1.innerText = "Ejercicio #1";
+    enlace1.target = "_blank";
+    li1.appendChild(enlace1);
+    ul.appendChild(li1);
+
+    var li3 = crearElemento("li");
+    var enlace3 = crearElemento("a");
+    enlace3.href = "html/ejercicio3.html";
+    enlace3.innerText = "Ejercicio #3";
+    enlace3.target = "_blank";
+    li3.appendChild(enlace3);
+    ul.appendChild(li3);
+
+    var li4 = crearElemento("li");
+    var enlace4 = crearElemento("a");
+    enlace4.href = "html/ejercicio4.html";
+    enlace4.innerText = "Ejercicio #4";
+    enlace4.target = "_blank";
+    li4.appendChild(enlace4);
+    ul.appendChild(li4);
+
+    adicionarTagABody(ul);
+
+            var p = crearElemento("p");
+            p.append("H1–H6, varios <p>, ");
+            var strongLiteral = crearElemento("strong");
+            adicionarTextoAtag("<strong>", strongLiteral);
+            p.append(strongLiteral, ", <em>. Tema: HTML como lenguaje de marcado (no programación).");
+            adicionarTagABody(p);
+    </script>
+</body>
+</html>

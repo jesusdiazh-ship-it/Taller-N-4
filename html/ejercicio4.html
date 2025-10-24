@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Este es el ejercicio 4">
+  <meta name="keywords" content="Registro, estudiantes, búsqueda">
+  <meta name="author" content="Jesús David Díaz Hoyos">
+  <title>Ejercicio #4</title>
+  <link rel="stylesheet" href="../css/estilos2.css">
+  <script src="../js/ejercicio4.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Ejercicio #4: Registro de estudiantes</h1>
+
+    <h3>Agregar estudiante</h3>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="number" id="edad" placeholder="Edad">
+    <input type="text" id="id" placeholder="Número de Identificación">
+    <button onclick="agregarEstudiante()">Agregar</button>
+
+    <h3>Buscar estudiante</h3>
+    <input type="text" id="buscarId" placeholder="ID a buscar">
+    <button onclick="buscarEstudiante()">Buscar</button>
+
+    <p id="salida"></p>
+  </div>
+</body>
+</html>

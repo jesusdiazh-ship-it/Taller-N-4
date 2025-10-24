@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Este es el ejercicio número 1">
+  <meta name="keywords" content="HTML, JavaScript , CSS, Desarrollo Web">
+  <meta name="author" content="Jesús David Díaz Hoyos">
+  <title>Ejercicio #1</title>
+  <script src="../js/ejercicio1.js"></script>
+</head>
+<body>
+
+  <script>
+    var h1 = crearTagConTextoAdicionarBody("h1", "HTML: Lenguaje de Contenido");
+
+  // Párrafo 1: poner solo 'HTML' en negrilla (El no va en negrita)
+  var p1 = crearElemento("p");
+  var strong1 = crearElemento("strong");
+  adicionarTextoAtag("HTML", strong1);
+  p1.append("El ", strong1, " (HyperText Markup Language) es el lenguaje estándar para la creación de páginas web. Su función principal es estructurar y dar formato al contenido, permitiendo que los navegadores lo interpreten correctamente.");
+  adicionarTagABody(p1);
+
+  var sub1 = crearTagConTextoAdicionarBody("h2", "No es un lenguaje de programación");
+
+  // Párrafo 2: poner en negrilla solo 'no permite ejecutar lógica'
+  var p2 = crearElemento("p");
+  p2.append("A menudo, los estudiantes confunden HTML con un lenguaje de programación. Sin embargo, HTML ");
+  var strong2 = crearElemento("strong");
+  adicionarTextoAtag("no permite ejecutar lógica", strong2);
+  p2.append(strong2, ", es decir, no puede realizar cálculos ni tomar decisiones. Su objetivo es describir el contenido y cómo este se organiza en una página web.");
+  adicionarTagABody(p2);
+
+  var sub2 = crearTagConTextoAdicionarBody("h3", "El concepto de marcado");
+
+  // Párrafo 3: poner en negrilla solo la palabra 'etiquetas'
+  var p3 = crearElemento("p");
+  p3.append("HTML funciona mediante ");
+  var strong3 = crearElemento("strong");
+  adicionarTextoAtag("etiquetas", strong3);
+  p3.append(strong3, " o tags que rodean el contenido y le otorgan significado. Por ejemplo, la etiqueta <p> indica que el texto es un párrafo, mientras que <h1> indica un encabezado principal.");
+  adicionarTagABody(p3);
+
+    var sub3 = crearTagConTextoAdicionarBody("h4", "Estructura básica");
+
+    // Párrafo 4: poner en negrilla solo las primeras apariciones de 'head' y 'body'
+    var p4 = crearElemento("p");
+    p4.append("Una página HTML comienza con la declaración <!DOCTYPE html>, seguida por las secciones <");
+    var strong4a = crearElemento("strong");
+    adicionarTextoAtag("head", strong4a);
+    p4.append(strong4a, "> y <");
+    var strong4b = crearElemento("strong");
+    adicionarTextoAtag("body", strong4b);
+    p4.append(strong4b, ">. En el head se definen los metadatos, mientras que en el body se coloca el contenido visible.");
+    adicionarTagABody(p4);
+
+    var sub4 = crearTagConTextoAdicionarBody("h5", "El rol del HTML en la web");
+
+    // Párrafo 5: poner en negrilla 'CSS' y 'JavaScript'
+    var p5 = crearElemento("p");
+    p5.append("En la estructura web, HTML es el esqueleto. Luego se complementa con ");
+    var strong5a = crearElemento("strong");
+    adicionarTextoAtag("CSS", strong5a);
+    p5.append(strong5a, " para estilos y ");
+    var strong5b = crearElemento("strong");
+    adicionarTextoAtag("JavaScript", strong5b);
+    p5.append(strong5b, " para la lógica e interactividad.");
+    adicionarTagABody(p5);
+
+    var conclusiones = crearTagConTextoAdicionarBody("h6", "Conclusiones");
+
+    // Párrafo 6: poner en negrilla 'HTML no es programación'
+    var p6 = crearElemento("p");
+    p6.append("Aprender HTML es fundamental para cualquier estudiante de desarrollo web, Recordemos: ");
+    var strong6 = crearElemento("strong");
+    adicionarTextoAtag("HTML no es programación", strong6);
+    p6.append(strong6, ", sino un lenguaje de marcado que define la estructura del contenido en la web.");
+    adicionarTagABody(p6);
+
+    var enlace = crearElemento("a");
+    adicionarTextoAtag("Volver a la página principal", enlace);
+    enlace.href = "../index.html";
+    // No necesitamos target="_blank" para navegación interna
+    adicionarTagABody(enlace);
+  </script>
+
+</body>
+</html>
